@@ -3,6 +3,7 @@
 Residents post problems, the owner gives work to workers, the committee posts notices and votes, and everyone sees progress and spending. People log in with Google.
 
 - `index.html`: the app
+- `privacy.html`: what is stored and who sees it; keep it true when the app changes
 - `config.js`: the Supabase project address and public key
 - `setup.sql`: the database and its access rules
 - `tests/rules.sql`: checks the rules on a throwaway Postgres, never on the real database
